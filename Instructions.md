@@ -43,7 +43,7 @@ Maybe you don't found the right tab, maybe you want a more specific clasificatio
   }
 ]
 ```
-* **\<iconPath\>**: it's the direction of the image that you will use as a icon for your tab. It should be a 12x12 png file.
+* **\<iconPath\>**: it's the direction of the image that you will use as a icon for your tab. It should be a 13x13 png file.
 * **\<tabName\>**: it's the name that will appear next to the icon.
 * **\<category\>**: it's the category of the tab, the name that you need to know to add books to that tab. I recommend using a single word, in lowercase.
 
